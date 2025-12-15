@@ -1,0 +1,5 @@
+cert/*
+data/*
+data.db
+
+node_modules
